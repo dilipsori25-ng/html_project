@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>feedback</title>
+</head>
+
+<body>
+    <h1>Submit feedback</h1>
+    <hr>
+    <div>
+        <form action="geeks for geeks.com"> <!-- form tag use to make a form in the page  and action attribute  use for submit the button-->
+            <div>
+                <label for="fname"><b>Full Name:</b></label><br> <!-- able tag use giving lable  and input  where type is text which is used write text in the box-->
+                <input type="text" id="fname" name="fname">
+            </div>
+            <br><br>
+
+            <div>
+                <label for="Email address"><b>Email Address:</b></label><br>
+                <input type="text" id="Email" name="Email">
+            </div>
+            <br><br>
+
+            <div>
+                <label for="phone"><b>Phone No. </b></label><br>
+                <input type="text" id="phone no." name="phone no.">
+            </div>
+            <br><br>
+
+            <div>
+                <label for="Feedback"><b>Feedback type</b></label><br>
+                <select name="feedback " id="feedback">
+                    <option value="general comment">General Comment</option>
+                    <option value="Bug Report">Bug report</option>
+                    <option value="Suggestions">Suggestions</option>
+                </select>
+            </div>
+            <br><br>
+
+            <div>
+                <label for="Overall Experience"><b>Overall Experience</b></label><br>
+                <input type="radio" id=" Excellent" name="Excellent" value="Excellent">
+                <label for="Excellent">Excellent</label><br>
+
+                <input type="radio" id=" good" name="good">
+                <label for="Good">Good</label><br>
+
+                <input type="radio" id="Average" name="Average">
+                <label for="Average">Average</label><br>
+
+                <input type="radio" id="poor" name="poor">
+                <label for="poor">Poor</label>
+            </div>
+            <br><br>
+
+            <div>
+                <label for="message">Your message</label><br>
+                <textarea name="message" id="message" placeholder="tell us more"></textarea> <!-- textarea use for text and placeholder attribute defines a sentence in textarea-->
+            </div>
+            <br><br>
+
+
+
+            <div>
+                <button type="submit">Submit Feedback</button>
+
+            </div>
+
+
+        </form>
+    </div>
+</body>
+
+</html>
